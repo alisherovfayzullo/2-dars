@@ -1,23 +1,83 @@
 *,
-*,
-::after,
+*::after,
 *::before {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
-html {
-  height: 100%;
-}
+
+html,
 body {
   height: 100%;
+}
+
+body {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   background-color: #663399;
   gap: 50px;
+  font-family: "Poppins", sans-serif;
 }
+.Top {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #fff;
+  width: 100%;
+  max-width: 450px;
+  height: 100px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px #00000022;
+}
+
+.Top h2 {
+  color: #663399;
+}
+
+.Top span {
+  color: blue;
+}
+
+.Top select {
+  padding: 8px 40px 8px 15px;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 8px;
+  border: 2px solid #8a2be2;
+  background-color: #fff;
+  color: #5a189a;
+  outline: none;
+  cursor: pointer;
+  box-shadow: 0 0 6px #8a2be255;
+}
+
+.Top select:hover {
+  background-color: #f3e8ff;
+  border-color: #6d28d9;
+  box-shadow: 0 0 10px #9d4edd99;
+}
+
+.Top select:focus {
+  border-color: #5b21b6;
+  box-shadow: 0 0 12px #7c3aedaa;
+}
+
+.Top select option {
+  background-color: #ffffff;
+  color: #5a189a;
+  font-weight: 500;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.Top select option:checked {
+  background-color: #e9d5ff;
+  color: #4c1d95;
+  font-weight: 600;
+}
+
 .container {
   width: 100%;
   max-width: 800px;
@@ -26,26 +86,79 @@ body {
   padding: 32px;
   text-align: center;
 }
+
 h1 {
   color: #ae00ff;
   margin-bottom: 12px;
 }
+
 input {
   border: 2px solid #663399;
   font-size: 2rem;
   padding: 5px 10px;
   border-radius: 6px;
+  color: #ae00ff;
 }
+
 input:focus {
   outline: 2px solid #663399;
 }
-.Top {
+
+.overlay {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #000000cc;
+}
+
+.modal {
+  padding: 12px;
+  text-align: center;
+  width: 100%;
+  max-width: 500px;
+  background-color: white;
+  border-radius: 12px;
+  position: relative;
+  box-shadow: 0 0 15px #00000044;
+}
+
+.box {
   display: flex;
   justify-content: space-around;
-  align-items: center;
+  color: #ae00ff;
+}
+
+.btn {
+  position: absolute;
+  border: none;
+  width: 40px;
+  height: 40px;
+  top: 10px;
+  right: 10px;
   background-color: white;
-  width: 100%;
-  max-width: 400px;
-  height: 100px;
-  border-radius: 12px;
+  border: 2px solid #663399;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #f3e8ff;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.modal-score {
+  font-weight: bold;
+  color: #ae00ff;
+}
+h3 {
+  color: #ae00ff;
 }

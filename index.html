@@ -3,18 +3,38 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Typing Game</title>
     <link rel="stylesheet" href="./CSS/main.css" />
   </head>
   <body>
     <div class="Top">
-      <h2 class="score">Score : <span>0</span></h2>
-      <h2 class="time">Time : <span>00:00</span></h2>
+      <h2 class="score">Score : <span class="score-inner">0</span></h2>
+      <select class="select">
+        <option value="easy">easy</option>
+        <option value="medium">medium</option>
+        <option value="hard">hard</option>
+      </select>
+      <h2 class="time">
+        Time :
+        <span class="time-menute">00</span> : <span class="time-sec">00</span>
+      </h2>
     </div>
+
     <div class="container">
       <h1></h1>
       <input class="input" type="text" autocomplete="off" autofocus />
     </div>
+
+    <div class="overlay hidden">
+      <div class="modal">
+        <button class="btn">
+          <img src="./refresh.png" alt="" width="15px" />
+        </button>
+        <h1>Vaqt tugadi !</h1>
+        <h3>Score :<span class="modal-score">0</span></h3>
+      </div>
+    </div>
+
     <script type="module" src="./JS/main.js"></script>
   </body>
 </html>
